@@ -1,0 +1,15 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "System Administrator",
+      "email": "admin@admin.com",
+      "password": "$2a$10$8K1p/a0dRTlR.6.8M.8w.OGOpU.Z8.8K1p/a0dRTlR.6.8M.8w.O",
+      "address": "System Address",
+      "role": "admin",
+      "created_at": "2024-01-01T00:00:00.000Z"
+    }
+  ],
+  "stores": [],
+  "ratings": []
+}
